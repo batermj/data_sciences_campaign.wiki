@@ -215,6 +215,6 @@ https://github.com/batermj/data_sciences_campaign/tree/master/DataMining/Guides
 3. 多部（英文）技术视频教程
 4. 多篇论文 
 
-![](/batermj/data_sciences_campaign/DataMining/Guides/WechatIMG392.jpeg '支付宝二维码')
-![](/batermj/data_sciences_campaign/DataMining/Guides/WechatIMG394.png '支付宝二维码')
-![](/batermj/data_sciences_campaign/DataMining/Guides/WechatIMG395.jpeg '支付宝二维码')
+![](/batermj/data_sciences_campaign/blob/master/DataMining/Guides/WechatIMG392.jpeg '支付宝二维码')
+![](/batermj/data_sciences_campaign/blob/master/DataMining/Guides/WechatIMG394.png '支付宝二维码')
+![](/batermj/data_sciences_campaign/blob/master/DataMining/Guides/WechatIMG395.jpeg '支付宝二维码')
