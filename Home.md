@@ -19,6 +19,7 @@ Welcome to the data_sciences_campaign（数据科学家系列课程Campaign） w
 | ds01100001 | v1.0 | 数据库和SQL实战培训课程 | 36小时 | 待定 |
 | ds01200001 | v1.0 | NoSQL和大数据实战培训课程 | 36小时 | 待定 |
 | ds01300001 | v1.0 | 算法实战培训课程 | 36小时 | 待定 |
+| ds01300002 | v1.0 | Data Compression Algorithm  数据压缩算法 | 36小时 | 待定 |
 | ds01400001 | v1.0 | 应用数学实战课程 | 36小时 | 待定 |
 | ds01400002 | v1.0 | Linear Algebra  线性代数 | 36小时 | 待定 |
 | ds01400003 | v1.0 | Abstract Algebra  抽象代数 | 36小时 | 待定 |
