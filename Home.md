@@ -84,6 +84,7 @@ Welcome to the data_sciences_campaign（数据科学家系列课程Campaign） w
 | 77 | ds04700001 | v1.0 | 区块链Blockchain系统架构实战课程 | 36小时 | 待定 |
 | 78 | ds04800001 | v1.0 | 数据科学家面试实战课程 | 36小时 | 待定 |
 
+
 ## 课程前提
 本课程前提：
 掌握基本Python/R语言基本编程能力；
