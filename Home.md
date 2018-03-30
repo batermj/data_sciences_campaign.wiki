@@ -2,11 +2,11 @@ Welcome to the data_sciences_campaign（数据科学家系列课程Campaign） w
 这一系列课程的目标是培训学员成为高薪高效的数据科学家； 
 
 
-# 数据科学家系列课程列表
-| 序号 | 课程编号 | 课程版本 | 课程名称 | 课时 | 收费标准 |
+# 数据科学家系列课程列表 Curriculum
+| No. | Course Code | Course Version | Course Name | Course Period(Hour) | 收费标准Fee |
 | :---: | :---: | :---: | :---: | :---: | :---: | 
-| 1 | ds00100001 | v1.0 | Python编程实战课程 | 36小时 | 750元 |
-| 2 | ds00200001 | v1.0 | R编程实战课程 | 36小时 | 待定 |
+| 1 | ds00100001 | v1.0 | Python编程实战课程Python Programming | 36小时 | 750元 |
+| 2 | ds00200001 | v1.0 | R编程实战课程R Programming | 36小时 | 待定 |
 | 3 | ds00300001 | v1.0 | C编程实战课程 | 36小时 | 待定 |
 | 4 | ds00400001 | v1.0 | C++编程实战课程 | 36小时 | 待定 |
 | 5 | ds00500001 | v1.0 | JAVA编程实战课程 | 36小时 | 待定 |
